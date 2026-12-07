@@ -1,34 +1,23 @@
-
 class Solution {
 public:
     int leastInterval(vector<char>& tasks, int n) {
-        
-        vector<int> freq(26, 0);
-
-        // Count frequency of each task
-        for(int i = 0; i < tasks.size(); i++) {
-            freq[tasks[i] - 'A']++;
+        vector<int> freq(26,0);
+        for(char ch : tasks){
+            freq[ch-'A']++;
         }
-
-        // Find maximum frequency
-        int maxFreq = 0;
-
-        for(int i = 0; i < 26; i++) {
-            maxFreq = max(maxFreq, freq[i]);
+        int maxfreq = 0;
+        for(int f: freq){
+          maxfreq = max(maxfreq,f);
         }
-
-        // Count tasks having maximum frequency
-        int countMax = 0;
-
-        for(int i = 0; i < 26; i++) {
-            if(freq[i] == maxFreq) {
-                countMax++;
+        int maxcount = 0;
+        for(int f: freq){
+            if(f==maxfreq){
+            maxcount++;
             }
         }
+        int result = max((int)tasks.size(), (n+1)*(maxfreq-1)+maxcount);
+        return result;
 
-        // Calculate minimum intervals
-        int ans = (maxFreq - 1) * (n + 1) + countMax;
-
-        return max((int)tasks.size(), ans);
-    }
+    }     
+    
 };
