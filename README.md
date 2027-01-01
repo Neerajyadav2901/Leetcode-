@@ -356,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Neerajyadav2901/Leetcode-/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/Neerajyadav2901/Leetcode-/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Neerajyadav2901/Leetcode-/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/Neerajyadav2901/Leetcode-/tree/master/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/Neerajyadav2901/Leetcode-/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Neerajyadav2901/Leetcode-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0778-swim-in-rising-water](https://github.com/Neerajyadav2901/Leetcode-/tree/master/0778-swim-in-rising-water) |
@@ -743,4 +744,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/Neerajyadav2901/Leetcode-/tree/master/0778-swim-in-rising-water) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Neerajyadav2901/Leetcode-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
